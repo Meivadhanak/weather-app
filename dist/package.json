@@ -3,12 +3,15 @@
   "version": "1.0.0",
   "description": "weather app",
   "main": "index.js",
+  "homepage": "https://Meivadhanak.github.io/weather-app",
   "scripts": {
-    "sass": "sass --watch scss:dist/css"
+    "sass": "sass --watch scss:dist/css",
+    "deploy": "gh-pages -d dist"
   },
   "author": "Vadhanak",
   "license": "MIT",
   "devDependencies": {
-    "sass": "^1.97.1"
+    "sass": "^1.97.1",
+    "gh-pages": "^5.0.0"
   }
 }
